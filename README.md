@@ -50,25 +50,25 @@ Bisa juga dibuka di NetBeans / IntelliJ / VS Code: jadikan folder `src` sebagai 
 
 Saat dibuka, aplikasi menampilkan kolom input, tombol **Cari** dan **Reset**, kartu hasil, serta **Daftar Kata** berisi seluruh 120 kosakata yang diurutkan sesuai abjad. Jumlah kosakata tampil di header dan di status bar.
 
-\[Tampilan awal](screenshots/01-tampilan-awal.png)
+[Tampilan awal](screenshots/01-tampilan-awal.png)
 
 ### 2\. Mencari Arti Kata
 
 User mengetik kata bahasa Inggris lalu menekan tombol **Cari** atau **Enter**. Arti kata tampil di kartu hasil. Pencarian **tidak membedakan huruf besar/kecil** dan spasi di awal/akhir diabaikan, jadi `Book`, `BOOK`, dan `book` tetap ditemukan.
 
-\[Kata ditemukan](screenshots/02-kata-ditemukan.png)
+[Kata ditemukan](screenshots/02-kata-ditemukan.png)
 
 ### 3\. Filter Daftar Kata Otomatis
 
 Saat user mengetik, **Daftar Kata** di sebelah kanan langsung tersaring sesuai huruf awal yang diketik (contoh: `ha` → `hand`, `happy`). User juga bisa **mengklik kata** di daftar untuk langsung melihat artinya.
 
-\[Filter daftar kata](screenshots/03-filter-daftar.png)
+[Filter daftar kata](screenshots/03-filter-daftar.png)
 
 ### 4\. Penanganan Exception: Kata Tidak Ada di Kamus
 
 Jika kata yang dicari tidak ada, `HashMap.get(k)` mengembalikan `null`. Method `cari()` lalu melempar `KataTidakDitemukanException`. Exception ini ditangkap oleh GUI dengan `try-catch` dan ditampilkan sebagai peringatan **"Kata tidak ada di kamus"**.
 
-\[Kata tidak ditemukan](screenshots/04-kata-tidak-ditemukan.png)
+[Kata tidak ditemukan](screenshots/04-kata-tidak-ditemukan.png)
 
 Potongan kode di `Kamus.java`:
 
@@ -106,7 +106,7 @@ try {
 
 Jika tombol **Cari** ditekan saat input masih kosong (atau hanya berisi spasi), aplikasi menampilkan pesan *"Silakan masukkan kata terlebih dahulu"* (ditangani lewat `IllegalArgumentException`).
 
-\[Input kosong](screenshots/05-input-kosong.png)
+[Input kosong](screenshots/05-input-kosong.png)
 
 ### 6\. Tombol Reset
 
